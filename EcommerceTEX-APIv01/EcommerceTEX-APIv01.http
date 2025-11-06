@@ -1,0 +1,6 @@
+@EcommerceTEX_APIv01_HostAddress = http://localhost:5098
+
+GET {{EcommerceTEX_APIv01_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

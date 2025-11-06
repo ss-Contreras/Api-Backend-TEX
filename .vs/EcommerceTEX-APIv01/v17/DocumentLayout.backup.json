@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\repository\\irepository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\repository\\irepository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\models\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\models\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\models\\dtos\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\models\\dtos\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\models\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\models\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\models\\dtos\\userloginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\models\\dtos\\userloginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\models\\dtos\\userreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\models\\dtos\\userreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\repository\\irepository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\repository\\irepository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|c:\\users\\lenovo yoga\\onedrive\\documentos\\misarchivos\\trabajo\\ecommerce-tex\\ecommercetex-apiv01\\ecommercetex-apiv01\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57105031-3DBC-4EE7-9F11-18B232CD6373}|EcommerceTEX-APIv01\\EcommerceTEX-APIv01.csproj|solutionrelative:ecommercetex-apiv01\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 354,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Repository\\IRepository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Repository\\IRepository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Repository\\IRepository\\IUserRepository.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Repository\\IRepository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:38:43.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Repository\\IRepository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Repository\\IRepository\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Repository\\IRepository\\IProductRepository.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Repository\\IRepository\\IProductRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:38:40.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserUpdateDTO.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Models\\Dtos\\UserUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserUpdateDTO.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Models\\Dtos\\UserUpdateDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwCEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:38:26.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserReadDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserReadDTO.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Models\\Dtos\\UserReadDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserReadDTO.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Models\\Dtos\\UserReadDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:38:22.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserLoginResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginResponseDTO.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginResponseDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginResponseDTO.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:38:17.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserLoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginDTO.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginDTO.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Models\\Dtos\\UserLoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:38:06.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserCreateDTO.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Models\\Dtos\\UserCreateDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\Dtos\\UserCreateDTO.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Models\\Dtos\\UserCreateDTO.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwCcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:38:00.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Program.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Program.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:36:41.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Controllers\\UserController.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:32:49.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Productscontroller.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Controllers\\Productscontroller.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Controllers\\Productscontroller.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Controllers\\Productscontroller.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Controllers\\Productscontroller.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:29:11.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:29:06.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Models\\User.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Models\\User.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwGEAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:16:07.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "EcommerceTEX-APIv01\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "EcommerceTEX-APIv01\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAuwEYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:14:43.37Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1537,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1630,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1498,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

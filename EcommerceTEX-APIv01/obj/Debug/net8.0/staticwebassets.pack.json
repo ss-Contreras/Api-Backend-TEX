@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\5d92f58b-8a6c-43dc-bf93-12ddcf50afe0.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\5d92f58b-8a6c-43dc-bf93-12ddcf50afe0.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\7a1dd9b1-5899-4504-9a5f-ca163529cf6f.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\7a1dd9b1-5899-4504-9a5f-ca163529cf6f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\806b7720-0250-448a-8f28-93fb71cba13b.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\806b7720-0250-448a-8f28-93fb71cba13b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\additional\\01692ecc-36be-41a5-8933-3f1e79393b8e.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\additional\\01692ecc-36be-41a5-8933-3f1e79393b8e.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\additional\\5e27fd5c-5752-4657-bdf3-d4dba1008fb4.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\additional\\5e27fd5c-5752-4657-bdf3-d4dba1008fb4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\additional\\7bf1f98b-3959-48ed-ad8a-13eca882909b.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\additional\\7bf1f98b-3959-48ed-ad8a-13eca882909b.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\additional\\ba40144b-35ed-4837-a4d6-f21944788544.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\additional\\ba40144b-35ed-4837-a4d6-f21944788544.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\additional\\c6400f75-062b-4da0-afb3-28a852aed84c.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\additional\\c6400f75-062b-4da0-afb3-28a852aed84c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\additional\\da59c56a-f647-4d19-9e20-7eb857385e63.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\additional\\da59c56a-f647-4d19-9e20-7eb857385e63.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo Yoga\\OneDrive\\Documentos\\MisArchivos\\Trabajo\\ecommerce-TEX\\EcommerceTEX-APIv01\\EcommerceTEX-APIv01\\wwwroot\\images\\products\\bf80e238-4a51-43b8-a82f-57582d5b767f.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\bf80e238-4a51-43b8-a82f-57582d5b767f.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EcommerceTEX-APIv01.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EcommerceTEX-APIv01.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EcommerceTEX-APIv01.props",
+      "PackagePath": "build\\EcommerceTEX-APIv01.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EcommerceTEX-APIv01.props",
+      "PackagePath": "buildMultiTargeting\\EcommerceTEX-APIv01.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EcommerceTEX-APIv01.props",
+      "PackagePath": "buildTransitive\\EcommerceTEX-APIv01.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

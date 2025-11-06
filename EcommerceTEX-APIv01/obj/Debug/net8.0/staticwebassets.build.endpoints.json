@@ -1,0 +1,826 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "images/products/5d92f58b-8a6c-43dc-bf93-12ddcf50afe0.jmn41kdbdg.jpg",
+      "AssetFile": "images/products/5d92f58b-8a6c-43dc-bf93-12ddcf50afe0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:57:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jmn41kdbdg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/5d92f58b-8a6c-43dc-bf93-12ddcf50afe0.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/5d92f58b-8a6c-43dc-bf93-12ddcf50afe0.jpg",
+      "AssetFile": "images/products/5d92f58b-8a6c-43dc-bf93-12ddcf50afe0.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:57:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/7a1dd9b1-5899-4504-9a5f-ca163529cf6f.jmn41kdbdg.jpg",
+      "AssetFile": "images/products/7a1dd9b1-5899-4504-9a5f-ca163529cf6f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 06:19:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jmn41kdbdg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/7a1dd9b1-5899-4504-9a5f-ca163529cf6f.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/7a1dd9b1-5899-4504-9a5f-ca163529cf6f.jpg",
+      "AssetFile": "images/products/7a1dd9b1-5899-4504-9a5f-ca163529cf6f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 06:19:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/806b7720-0250-448a-8f28-93fb71cba13b.jmn41kdbdg.jpg",
+      "AssetFile": "images/products/806b7720-0250-448a-8f28-93fb71cba13b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:35:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jmn41kdbdg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/806b7720-0250-448a-8f28-93fb71cba13b.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/806b7720-0250-448a-8f28-93fb71cba13b.jpg",
+      "AssetFile": "images/products/806b7720-0250-448a-8f28-93fb71cba13b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:35:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/01692ecc-36be-41a5-8933-3f1e79393b8e.jpg",
+      "AssetFile": "images/products/additional/01692ecc-36be-41a5-8933-3f1e79393b8e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "35582"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:57:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/01692ecc-36be-41a5-8933-3f1e79393b8e.ni4gw0vhb8.jpg",
+      "AssetFile": "images/products/additional/01692ecc-36be-41a5-8933-3f1e79393b8e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "35582"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:57:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ni4gw0vhb8"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/additional/01692ecc-36be-41a5-8933-3f1e79393b8e.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/5e27fd5c-5752-4657-bdf3-d4dba1008fb4.jpg",
+      "AssetFile": "images/products/additional/5e27fd5c-5752-4657-bdf3-d4dba1008fb4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "35582"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 06:19:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/5e27fd5c-5752-4657-bdf3-d4dba1008fb4.ni4gw0vhb8.jpg",
+      "AssetFile": "images/products/additional/5e27fd5c-5752-4657-bdf3-d4dba1008fb4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "35582"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 06:19:18 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ni4gw0vhb8"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/additional/5e27fd5c-5752-4657-bdf3-d4dba1008fb4.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/7bf1f98b-3959-48ed-ad8a-13eca882909b.jmn41kdbdg.jpg",
+      "AssetFile": "images/products/additional/7bf1f98b-3959-48ed-ad8a-13eca882909b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 04:49:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jmn41kdbdg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/additional/7bf1f98b-3959-48ed-ad8a-13eca882909b.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/7bf1f98b-3959-48ed-ad8a-13eca882909b.jpg",
+      "AssetFile": "images/products/additional/7bf1f98b-3959-48ed-ad8a-13eca882909b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 04:49:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/ba40144b-35ed-4837-a4d6-f21944788544.jpg",
+      "AssetFile": "images/products/additional/ba40144b-35ed-4837-a4d6-f21944788544.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:57:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/ba40144b-35ed-4837-a4d6-f21944788544.y17zfkixy3.jpg",
+      "AssetFile": "images/products/additional/ba40144b-35ed-4837-a4d6-f21944788544.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:57:25 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y17zfkixy3"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/additional/ba40144b-35ed-4837-a4d6-f21944788544.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/c6400f75-062b-4da0-afb3-28a852aed84c.jpg",
+      "AssetFile": "images/products/additional/c6400f75-062b-4da0-afb3-28a852aed84c.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:35:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/c6400f75-062b-4da0-afb3-28a852aed84c.y17zfkixy3.jpg",
+      "AssetFile": "images/products/additional/c6400f75-062b-4da0-afb3-28a852aed84c.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:35:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "y17zfkixy3"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ilK+4peU+AnvKyo3x7HMIPj23+eXQVenkSGv41GVtIw="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/additional/c6400f75-062b-4da0-afb3-28a852aed84c.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/da59c56a-f647-4d19-9e20-7eb857385e63.jpg",
+      "AssetFile": "images/products/additional/da59c56a-f647-4d19-9e20-7eb857385e63.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "35582"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:35:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/additional/da59c56a-f647-4d19-9e20-7eb857385e63.ni4gw0vhb8.jpg",
+      "AssetFile": "images/products/additional/da59c56a-f647-4d19-9e20-7eb857385e63.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "35582"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 13:35:15 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ni4gw0vhb8"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ITVg+lB1bFXaP+qBoj3JCL3xemdCHt7x7gLShlY9oZ4="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/additional/da59c56a-f647-4d19-9e20-7eb857385e63.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/bf80e238-4a51-43b8-a82f-57582d5b767f.jmn41kdbdg.jpg",
+      "AssetFile": "images/products/bf80e238-4a51-43b8-a82f-57582d5b767f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 04:49:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jmn41kdbdg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/bf80e238-4a51-43b8-a82f-57582d5b767f.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/bf80e238-4a51-43b8-a82f-57582d5b767f.jpg",
+      "AssetFile": "images/products/bf80e238-4a51-43b8-a82f-57582d5b767f.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "45231"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 25 Feb 2025 04:49:53 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m1EvcIfEtl9aoUlPF2032c0jllwBsyyf1jVjK6wrLp0="
+        }
+      ]
+    }
+  ]
+}
